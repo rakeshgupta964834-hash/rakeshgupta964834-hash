@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Rakesh Gupta 👋
 
-<!--
-**rakeshgupta964834-hash/rakeshgupta964834-hash** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer
 
-Here are some ideas to get you started:
+I'm a Computer Science and Information Technology student passionate about Artificial Intelligence, Machine Learning, and Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technical Skills
+- Python
+- C++
+- Data Structures & Algorithms
+- NumPy, Pandas, Seaborn
+- DBMS, SQL
+
+### Currently Learning
+- Machine Learning
+- Deep Learning
+- Open Source Development
+- Git & GitHub
+
+### 2027 Goals
+- Contribute to open-source projects.
+- Participate in Google Summer of Code.
+- Build practical AI/ML projects.
+
+### Interests
+AI | Machine Learning | Problem Solving | Open Source
+
+
