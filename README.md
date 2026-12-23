@@ -9,7 +9,7 @@ I'm a Computer Science and Information Technology student passionate about Artif
 - C++
 - Data Structures & Algorithms
 - NumPy, Pandas, Seaborn
-- DBMS, SQL
+- DBMS, SQL,PostgreSQL
 
 ### Currently Learning
 - Machine Learning
